@@ -2,6 +2,7 @@
   "name": "saffron-hearth-restaurant-platform",
   "private": true,
   "version": "1.0.0",
+  "homepage": "https://rakibhjoy.github.io/Online-Food-Ordering-Platform/",
   "type": "module",
   "scripts": {
     "dev": "vite",

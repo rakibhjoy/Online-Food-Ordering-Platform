@@ -1,5 +1,7 @@
 # Saffron & Hearth — Restaurant Business Management & Online Food Ordering Platform
 
+**Live Demo:** [https://rakibhjoy.github.io/Online-Food-Ordering-Platform/](https://rakibhjoy.github.io/Online-Food-Ordering-Platform/)
+
 A modern, responsive React frontend for a complete restaurant business platform — featuring a customer online ordering storefront, full admin management dashboard, dark-mode Kitchen Display System (KDS), and delivery rider portal.
 
 Built with **Bangladeshi Taka (`৳` / BDT)** pricing, live cross-portal state synchronization, role-based access control (RBAC), and a backend-ready REST API & MySQL schema architecture.
@@ -77,6 +79,17 @@ npm run preview
 ```
 
 Open `http://localhost:5173` in your browser.
+
+---
+
+## Deploying to GitHub Pages
+
+This project includes a GitHub Actions workflow (`.github/workflows/deploy.yml`) configured with `base: '/Online-Food-Ordering-Platform/'` and `HashRouter` so all routes work without 404 errors on GitHub Pages.
+
+1. Push this repository to GitHub on the `main` branch.
+2. Go to **Settings → Pages** in your GitHub repository.
+3. Under **Build and deployment → Source**, select **GitHub Actions**.
+4. Every push to `main` (or manual run from the **Actions** tab) will automatically build and publish the site to [https://rakibhjoy.github.io/Online-Food-Ordering-Platform/](https://rakibhjoy.github.io/Online-Food-Ordering-Platform/).
 
 ---
 
